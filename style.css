@@ -1,0 +1,62 @@
+.calculator {
+  backdrop-filter: blur(20px);
+  padding: 20px;
+  border-radius: 20px;
+  width: 320px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* fondo general */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  margin: 0;
+  height: 100vh;
+}
+
+/* botones */
+button {
+  border-radius: 12px;
+  background: rgba(255,255,255,0.25);
+  padding: 15px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.buttons {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.display {
+  font-size: 2rem;
+  color: white;
+  height: 60px;
+  margin-bottom: 15px;
+  text-align: right;
+  overflow-x: auto;
+}
+
+.scientific {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* hover botones */
+button:hover {
+  background: rgba(255,255,255,0.4);
+}
